@@ -13,7 +13,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 FILIERES = [
     # ----------------------------------------------------------------
     dict(
-        slug="sante", color="--sante", icon="icon-sante",
+        slug="sante", photo="nurse2", color="--sante", icon="icon-sante",
         name_fr="Soins Infirmiers", name_ar="العلوم التمريضية",
         tag_fr="Le soin au cœur du métier, l'allemand au cœur du cursus : un diplôme conforme au référentiel du Ministère de la Santé et une passerelle vers l'Allemagne.",
         tag_ar="العناية في صميم المهنة، والألمانية في صميم التكوين: دبلوم مطابق لمرجعية وزارة الصحة وجسر نحو ألمانيا.",
@@ -85,7 +85,7 @@ FILIERES = [
     ),
     # ----------------------------------------------------------------
     dict(
-        slug="laboratoire", color="--labo", icon="icon-labo",
+        slug="laboratoire", photo="lab", color="--labo", icon="icon-labo",
         name_fr="Analyses Biomédicales (Laboratoire)", name_ar="التحاليل الطبية (المختبر)",
         tag_fr="La rigueur scientifique au service de la santé : du laboratoire d'analyses médicales au contrôle qualité industriel, avec la norme ISO 15189 au programme.",
         tag_ar="الدقة العلمية في خدمة الصحة: من مختبر التحاليل الطبية إلى مراقبة الجودة الصناعية، مع معيار ISO 15189 في البرنامج.",
@@ -154,7 +154,7 @@ FILIERES = [
     ),
     # ----------------------------------------------------------------
     dict(
-        slug="tourisme", color="--tourisme", icon="icon-tourisme",
+        slug="tourisme", photo="reception", color="--tourisme", icon="icon-tourisme",
         name_fr="Accueil, Tourisme &amp; Réception", name_ar="الاستقبال والسياحة",
         tag_fr="L'excellence de l'accueil à Marrakech, capitale mondiale du tourisme : réception, gestion hôtelière, événementiel (MICE) et 3 langues au programme.",
         tag_ar="التميز في الاستقبال بمراكش، عاصمة السياحة العالمية: الاستقبال، التدبير الفندقي، الفعاليات وثلاث لغات في البرنامج.",
@@ -223,7 +223,7 @@ FILIERES = [
     ),
     # ----------------------------------------------------------------
     dict(
-        slug="digital", color="--digital", icon="icon-digital",
+        slug="digital", photo="code", color="--digital", icon="icon-digital",
         name_fr="Digital &amp; Intelligence Artificielle", name_ar="الرقمنة والذكاء الاصطناعي",
         tag_fr="Le métier le plus transversal : développement informatique puis Data & IA — tous les secteurs recrutent, le télétravail ouvre le monde.",
         tag_ar="المهنة الأكثر شمولية: تطوير المعلوميات ثم البيانات والذكاء الاصطناعي — جميع القطاعات توظف، والعمل عن بعد يفتح العالم.",
@@ -475,7 +475,7 @@ def page(f):
 
 <main id="main">
 
-<section class="page-hero tinted" style="--fc:var({f["color"]})">
+<section class="page-hero tinted has-photo" style="--fc:var({f["color"]});--hero-img:url('../assets/img/{f["photo"]}.webp')">
   <div class="container">
     <p class="crumbs"><a href="../index.html"><span data-fr>Accueil</span><span data-ar>الرئيسية</span></a> / <span data-fr>Filières</span><span data-ar>الشعب</span> / <span data-fr>{f["name_fr"]}</span><span data-ar>{f["name_ar"]}</span></p>
     <div class="hero-icon"><svg viewBox="0 0 24 24"><use href="#{f["icon"]}"/></svg></div>

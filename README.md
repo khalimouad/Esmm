@@ -69,8 +69,9 @@ côté service (Formspree/Brevo) ou via votre backend.
 - Montants des frais de scolarité (valeurs indicatives dans `admissions.html`).
 - Adresse exacte + iframe Google Maps (`contact.html`), liens réseaux sociaux.
 - Raison sociale / RC / ICE dans `mentions-legales.html`.
-- Photos réelles du campus (le design actuel utilise des illustrations/dégradés en attendant
-  la séance photo prévue au cahier des charges).
+- Photos : le site utilise des photos libres de droits (licence Unsplash, `assets/img/`,
+  format WebP) en attendant la séance photo sur site prévue au cahier des charges —
+  remplacer les fichiers en conservant les mêmes noms suffit.
 
 ## Modifier les programmes des filières
 

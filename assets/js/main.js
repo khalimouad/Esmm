@@ -36,12 +36,24 @@
 
   var burger = document.querySelector(".burger");
   if (burger) {
+    var backdrop = document.createElement("div");
+    backdrop.className = "nav-backdrop";
+    document.body.appendChild(backdrop);
+
+    function closeNav() {
+      document.body.classList.remove("nav-open");
+      burger.setAttribute("aria-expanded", "false");
+    }
     burger.addEventListener("click", function () {
       var open = document.body.classList.toggle("nav-open");
       burger.setAttribute("aria-expanded", open ? "true" : "false");
     });
+    backdrop.addEventListener("click", closeNav);
+    document.addEventListener("keydown", function (e) {
+      if (e.key === "Escape") closeNav();
+    });
     document.querySelectorAll(".mobile-nav a").forEach(function (a) {
-      a.addEventListener("click", function () { document.body.classList.remove("nav-open"); });
+      a.addEventListener("click", closeNav);
     });
   }
 
